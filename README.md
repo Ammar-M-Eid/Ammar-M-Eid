@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/quantum-animation.svg" alt="Animated Bloch sphere with a rotating quantum state, code sketch, and sample test results" width="100%">
+  <img src="assets/quantum-animation.svg" alt="Animated Bloch sphere with a qubit preparation circuit, phase readout, code sketch, and sample test results" width="100%">
 
 ### Building reliable software, one good idea at a time.
 
