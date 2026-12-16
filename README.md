@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/quantum-animation.svg" alt="Animated quantum particles following glowing orbital paths" width="100%">
+  <img src="assets/quantum-animation.svg" alt="Animated Bloch sphere with a rotating quantum state, code sketch, and sample test results" width="100%">
 
 ### Building reliable software, one good idea at a time.
 
@@ -25,6 +25,10 @@ I’m **Ammar M. Eid**, a software engineering student at AIU and software teste
 | [**QashFlow**](https://github.com/Ammar-M-Eid/QashfFlow) | Hybrid quantum–classical machine learning for financial option pricing. |
 | [**SigmaPay**](https://github.com/Ammar-M-Eid/Sigma-Pay) | A React/TypeScript personal-finance app with an Express API, service-based backend, and Docker Compose setup. |
 | [**GEM · Horus visitor companion**](https://github.com/Ammar-M-Eid/GEM) | A visitor-planning web app with browser tests and GitHub Pages deployment. |
+
+### ✅ Test mindset
+
+The animated banner includes a small **sample** test run for visual effect. Its “checks passed” display is decorative—not a live CI result. See each project’s repository for real checks and implementation details.
 
 ---
 
