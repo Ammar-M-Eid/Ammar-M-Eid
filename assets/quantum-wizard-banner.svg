@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Ammar's quantum observatory</title>
+  <desc id="desc">A deep indigo night sky with softly glowing stars, orbital paths, and an animated quantum atom.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111332"/>
+      <stop offset=".55" stop-color="#171b46"/>
+      <stop offset="1" stop-color="#21153d"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#70e1d1"/>
+      <stop offset=".48" stop-color="#a8a2ff"/>
+      <stop offset="1" stop-color="#f0a6d9"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#a8a2ff" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#a8a2ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="340" rx="26" fill="url(#sky)"/>
+  <circle cx="960" cy="158" r="205" fill="url(#glow)"/>
+  <path d="M0 278C205 240 307 306 490 270s292-95 460-47 192 8 250-4v121H0Z" fill="#22234f" opacity=".52"/>
+  <path d="M0 305c190-48 322 3 510-28s324-50 463-20 174 12 227-1" fill="none" stroke="url(#aurora)" stroke-opacity=".16" stroke-width="2"/>
+
+  <g fill="#f3efff">
+    <circle cx="87" cy="66" r="1.8"><animate attributeName="opacity" values=".35;1;.35" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="216" cy="46" r="1.4"><animate attributeName="opacity" values="1;.25;1" dur="4.6s" repeatCount="indefinite"/></circle>
+    <circle cx="340" cy="78" r="1.7"><animate attributeName="opacity" values=".3;.95;.3" dur="5.1s" repeatCount="indefinite"/></circle>
+    <circle cx="474" cy="43" r="1.2"><animate attributeName="opacity" values=".25;1;.25" dur="3.3s" repeatCount="indefinite"/></circle>
+    <circle cx="580" cy="78" r="1.6"><animate attributeName="opacity" values="1;.35;1" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="704" cy="46" r="1.4"><animate attributeName="opacity" values=".3;1;.3" dur="5.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1038" cy="50" r="1.6"><animate attributeName="opacity" values="1;.25;1" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1110" cy="112" r="1.3"><animate attributeName="opacity" values=".3;1;.3" dur="3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="1085" cy="264" r="1.6"><animate attributeName="opacity" values=".25;.9;.25" dur="4.9s" repeatCount="indefinite"/></circle>
+    <circle cx="165" cy="255" r="1.2"><animate attributeName="opacity" values="1;.3;1" dur="5s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <g transform="translate(930 168)" fill="none" stroke="url(#aurora)" stroke-width="1.6" opacity=".8">
+    <ellipse rx="146" ry="54"/>
+    <ellipse rx="146" ry="54" transform="rotate(60)"/>
+    <ellipse rx="146" ry="54" transform="rotate(120)"/>
+    <circle r="13" fill="#b7adff" stroke="none" filter="url(#softGlow)"/>
+    <circle r="5" fill="#fff" stroke="none"/>
+    <circle r="4" fill="#75e8d2" stroke="none">
+      <animateMotion dur="12s" repeatCount="indefinite" path="M146 0 A146 54 0 1 1 -146 0 A146 54 0 1 1 146 0"/>
+    </circle>
+    <circle r="3.5" fill="#f6addd" stroke="none">
+      <animateMotion dur="17s" repeatCount="indefinite" path="M73 126 A146 54 0 1 1 -73 -126 A146 54 0 1 1 73 126"/>
+    </circle>
+  </g>
+
+  <g transform="translate(78 97)">
+    <rect width="91" height="25" rx="12.5" fill="#ffffff" fill-opacity=".08" stroke="#c1b6ff" stroke-opacity=".32"/>
+    <text x="45.5" y="17" text-anchor="middle" fill="#c8c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">HELLO, I'M</text>
+  </g>
+  <text x="74" y="183" fill="#fff" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="58" font-weight="750" letter-spacing="-2">Ammar M. Eid</text>
+  <text x="78" y="222" fill="#c8c7e8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="19">Software engineering student · Software tester</text>
+  <text x="78" y="263" fill="#83e2d4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.2">ENGINEERING  /  TESTING  /  QUANTUM CURIOSITY</text>
+</svg>
