@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="460" viewBox="0 0 1400 460" role="img" aria-labelledby="title desc">
-  <title id="title">Ammar's animated quantum and testing lab</title>
-  <desc id="desc">An animated code terminal and sample test panel beside a system model that routes market data through classical and quantum pricing paths.</desc>
+  <title id="title">Ammar's coding and quantum fantasy lab</title>
+  <desc id="desc">An animated code terminal and sample checks beside original illustrated characters in a starry, enchanted study.</desc>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#10132e"/>
@@ -12,9 +12,22 @@
       <stop offset=".48" stop-color="#a8a2ff"/>
       <stop offset="1" stop-color="#f0a6d9"/>
     </linearGradient>
+    <linearGradient id="cloak" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#594b91"/>
+      <stop offset="1" stop-color="#292650"/>
+    </linearGradient>
+    <linearGradient id="hoodie" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2e7794"/>
+      <stop offset="1" stop-color="#27345f"/>
+    </linearGradient>
     <radialGradient id="glow">
-      <stop offset="0" stop-color="#a8a2ff" stop-opacity=".29"/>
+      <stop offset="0" stop-color="#a8a2ff" stop-opacity=".34"/>
       <stop offset="1" stop-color="#a8a2ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb">
+      <stop offset="0" stop-color="#dfffff"/>
+      <stop offset=".36" stop-color="#70e1d1"/>
+      <stop offset="1" stop-color="#7c71df" stop-opacity=".35"/>
     </radialGradient>
     <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
@@ -23,13 +36,10 @@
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
-      <path d="M0 0 7 3.5 0 7Z" fill="#79dfd4"/>
-    </marker>
   </defs>
 
   <rect width="1400" height="460" rx="28" fill="url(#sky)"/>
-  <circle cx="1170" cy="170" r="290" fill="url(#glow)"/>
+  <circle cx="1160" cy="170" r="290" fill="url(#glow)"/>
   <path d="M0 382c224-66 329 15 553-29s351-93 529-41 239 14 318-13v161H0Z" fill="#22234f" opacity=".48"/>
   <path d="M0 423c208-51 385 9 593-29s439-70 593-31 160 19 214-1" fill="none" stroke="url(#aurora)" stroke-opacity=".16" stroke-width="2"/>
 
@@ -79,52 +89,99 @@
   </g>
 
   <g>
-    <rect x="686" y="49" width="661" height="374" rx="19" fill="#10152e" fill-opacity=".82" stroke="#b3aaff" stroke-opacity=".33"/>
-    <circle cx="714" cy="78" r="4" fill="#72e1d1"/>
-    <text x="728" y="82" fill="#d6d2f3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5">SYSTEM MODEL / OPTION-PRICING FLOW</text>
-    <text x="715" y="111" fill="#8f91b5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">MARKET DATA IN  →  MODEL CHOICE  →  PRICING INSIGHTS OUT</text>
+    <rect x="686" y="49" width="661" height="374" rx="19" fill="#10152e" fill-opacity=".84" stroke="#b3aaff" stroke-opacity=".33"/>
+    <path d="M728 390V210c0-71 54-122 126-122h327c72 0 126 51 126 122v180" fill="#151a3a" stroke="#766fbd" stroke-opacity=".6" stroke-width="2"/>
+    <path d="M755 390V218c0-54 42-96 99-96h301c57 0 99 42 99 96v172" fill="none" stroke="#a89bff" stroke-opacity=".17"/>
+    <circle cx="1196" cy="139" r="48" fill="#c8c0ff" opacity=".08"/>
+    <circle cx="1196" cy="139" r="31" fill="#f5dc9a" opacity=".75"/>
+    <circle cx="1209" cy="128" r="31" fill="#151a3a"/>
+    <path d="M711 391h610" stroke="#958ed0" stroke-opacity=".5" stroke-width="2"/>
+    <path d="M745 386h545" stroke="#dfc887" stroke-opacity=".2" stroke-width="3"/>
 
-    <g fill="none" stroke="#79dfd4" stroke-width="1.7" marker-end="url(#arrow)">
-      <path d="M837 169h25" stroke-dasharray="6 5">
-        <animate attributeName="stroke-dashoffset" values="22;0" dur="1.2s" repeatCount="indefinite"/>
-      </path>
-      <path d="M985 169h25" stroke-dasharray="6 5">
-        <animate attributeName="stroke-dashoffset" values="22;0" dur="1.2s" repeatCount="indefinite"/>
-      </path>
-      <path d="M1133 169h25" stroke-dasharray="6 5">
-        <animate attributeName="stroke-dashoffset" values="22;0" dur="1.2s" repeatCount="indefinite"/>
-      </path>
+    <g fill="#f5eac5">
+      <path d="m775 144 3-8 3 8 8 3-8 3-3 8-3-8-8-3Z"><animate attributeName="opacity" values=".3;1;.3" dur="2.8s" repeatCount="indefinite"/></path>
+      <path d="m1279 196 2-6 2 6 6 2-6 2-2 6-2-6-6-2Z"><animate attributeName="opacity" values="1;.25;1" dur="3.6s" repeatCount="indefinite"/></path>
+      <path d="m1035 103 2-6 2 6 6 2-6 2-2 6-2-6-6-2Z"><animate attributeName="opacity" values=".3;1;.3" dur="4s" repeatCount="indefinite"/></path>
     </g>
-    <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
-      <rect x="711" y="132" width="126" height="75" rx="12" fill="#20264a" stroke="#76d9d3" stroke-opacity=".6"/>
-      <text x="774" y="159" text-anchor="middle" fill="#a8eee4" font-size="12" font-weight="700">MARKET DATA</text>
-      <text x="774" y="180" text-anchor="middle" fill="#a8aacb" font-size="10">spreadsheet</text>
-      <rect x="859" y="132" width="126" height="75" rx="12" fill="#20264a" stroke="#9f9afa" stroke-opacity=".65"/>
-      <text x="922" y="159" text-anchor="middle" fill="#c7c1ff" font-size="12" font-weight="700">VALIDATE</text>
-      <text x="922" y="180" text-anchor="middle" fill="#a8aacb" font-size="10">prepare inputs</text>
-      <rect x="1007" y="132" width="126" height="75" rx="12" fill="#20264a" stroke="#c59be7" stroke-opacity=".7"/>
-      <text x="1070" y="159" text-anchor="middle" fill="#e2b9f1" font-size="12" font-weight="700">HYBRID MODEL</text>
-      <text x="1070" y="180" text-anchor="middle" fill="#a8aacb" font-size="10">classical + quantum</text>
-      <rect x="1155" y="132" width="126" height="75" rx="12" fill="#20264a" stroke="#76d9d3" stroke-opacity=".6"/>
-      <text x="1218" y="159" text-anchor="middle" fill="#a8eee4" font-size="12" font-weight="700">RESULTS</text>
-      <text x="1218" y="180" text-anchor="middle" fill="#a8aacb" font-size="10">price + analytics</text>
+
+    <g transform="translate(1230 212) rotate(12)">
+      <path d="M0 0 48-40" stroke="#f1d48d" stroke-width="4" stroke-linecap="round"/>
+      <path d="M45-43q13-9 16-19" fill="none" stroke="#fff1bc" stroke-width="2" filter="url(#softGlow)"/>
+      <path d="m60-69 2-8 3 8 8 3-8 3-3 8-2-8-8-3Z" fill="#fff2b5">
+        <animate attributeName="opacity" values=".35;1;.35" dur="1.8s" repeatCount="indefinite"/>
+      </path>
     </g>
 
     <g>
-      <rect x="711" y="235" width="570" height="151" rx="13" fill="#0c1026" stroke="#9e9aff" stroke-opacity=".28"/>
-      <text x="733" y="263" fill="#c8c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.1">TEST LOOP <tspan fill="#8587ab">/ VISUAL DEMO</tspan></text>
-      <rect x="1111" y="247" width="147" height="27" rx="13.5" fill="#68e0b0" fill-opacity=".12" stroke="#68e0b0" stroke-opacity=".42"/>
-      <circle cx="1127" cy="260.5" r="4" fill="#68e0b0" filter="url(#softGlow)"/>
-      <text x="1139" y="265" fill="#94efc4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">3 / 3 CHECKS PASS</text>
-      <text x="733" y="294" fill="#a8aacb" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">Validate inputs</text>
-      <text x="899" y="294" fill="#a8aacb" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">Exercise model</text>
-      <text x="1067" y="294" fill="#a8aacb" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">Check result</text>
-      <rect x="733" y="310" width="526" height="7" rx="3.5" fill="#262b4e"/>
-      <rect x="733" y="310" width="0" height="7" rx="3.5" fill="url(#aurora)">
-        <animate attributeName="width" values="0;526;526;0" keyTimes="0;.35;.82;1" dur="6s" repeatCount="indefinite"/>
-      </rect>
-      <text x="733" y="353" fill="#8587ab" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing=".8">SAMPLE ANIMATION · NOT A LIVE CI RESULT</text>
-      <text x="1207" y="353" text-anchor="end" fill="#8587ab" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">REPEAT ↻</text>
+      <path d="M787 408 798 329q8-30 43-40l27 18 28-18q39 9 48 40l13 79Z" fill="url(#hoodie)" stroke="#82d8dd" stroke-opacity=".32"/>
+      <path d="m840 299 28 30 27-30" fill="none" stroke="#a4e7e1" stroke-width="5"/>
+      <path d="M802 337q-28 1-32 31l-7 27 35 7 15-51" fill="#304e77" stroke="#79c8d6" stroke-opacity=".4"/>
+      <circle cx="759" cy="394" r="11" fill="#edc0a9"/>
+      <path d="M758 389q-4-7 1-10 5 0 7 7" fill="none" stroke="#edc0a9" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="867" cy="253" rx="43" ry="51" fill="#efc7b5"/>
+      <path d="M826 253q-13-48 22-68 13-27 47-8 30 8 24 53l-15-15-9 11-11-22-18 22-15-12-15 32Z" fill="#25264c"/>
+      <path d="M831 230q-17 5-12 26 7-7 15-6m67-15q17 4 14 24l-13-8" fill="#25264c"/>
+      <path d="M844 255q8-8 15 0m18 0q8-8 15 0" fill="none" stroke="#43354c" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="851" cy="257" r="2.3" fill="#303859"/>
+      <circle cx="886" cy="257" r="2.3" fill="#303859"/>
+      <path d="M861 278q7 6 14 0" fill="none" stroke="#ad6878" stroke-width="2" stroke-linecap="round"/>
+      <path d="M823 245q8-20 25-26m-19 41q-2 18 9 29" fill="none" stroke="#292a52" stroke-width="5" stroke-linecap="round"/>
+      <path d="M911 342q24-8 46 8l26 16-18 23-39-15" fill="#304e77" stroke="#79c8d6" stroke-opacity=".4"/>
+      <circle cx="969" cy="371" r="10" fill="#efc7b5"/>
     </g>
+
+    <g>
+      <path d="M1050 409q5-87 30-105l18-13 63-2 33 17q20 23 25 103Z" fill="url(#cloak)" stroke="#c3a9ed" stroke-opacity=".5"/>
+      <path d="M1092 298q-11-32 6-62 14-24 43-24 34 1 49 29 9 20 0 50l-17-16-18 12-17-18-21 18-12-11Z" fill="#49406f" stroke="#c8b7ef" stroke-opacity=".48" stroke-width="2"/>
+      <ellipse cx="1140" cy="264" rx="31" ry="39" fill="#e5bda9"/>
+      <path d="M1109 254q7-32 32-32 22 0 31 30l-12-9-11 13-14-14-15 15-11-4Z" fill="#392f50"/>
+      <path d="M1123 265q6-6 12 0m13 0q6-6 12 0" fill="none" stroke="#43354c" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="1129" cy="267" r="2" fill="#34354d"/>
+      <circle cx="1154" cy="267" r="2" fill="#34354d"/>
+      <path d="m1137 286 5 2" stroke="#a76671" stroke-width="2" stroke-linecap="round"/>
+      <path d="M1094 314q-28 16-26 56l20 5m89-61q29 23 29 55l-21 8" fill="none" stroke="#6b5b9e" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="1067" cy="371" r="9" fill="#e5bda9"/>
+      <circle cx="1204" cy="369" r="9" fill="#e5bda9"/>
+      <path d="M1087 410 1140 323l55 87" fill="none" stroke="#d7c8f2" stroke-opacity=".4" stroke-width="2"/>
+      <path d="m1140 327 8 18-8 9-9-9Z" fill="#e1c47d"/>
+    </g>
+
+    <g transform="translate(1020 217)">
+      <path d="M-19 5q-5-29 12-34 20-4 26 17l-2 24-19 14-19-9Z" fill="#f1eee8"/>
+      <path d="m-17-16-9-17 17 10m19 0 10-17-2 22" fill="#e2d9d4"/>
+      <ellipse cx="-8" cy="-3" rx="7" ry="8" fill="#463954"/>
+      <ellipse cx="12" cy="-3" rx="7" ry="8" fill="#463954"/>
+      <circle cx="-8" cy="-3" r="3" fill="#f2d989"/>
+      <circle cx="12" cy="-3" r="3" fill="#f2d989"/>
+      <path d="m0 1 5 5-5 4" fill="#e7a666"/>
+      <path d="M-20 10q20 8 40-2" fill="none" stroke="#d8c8a9" stroke-width="2"/>
+      <path d="M-26 27h52" stroke="#d7c28c" stroke-width="3"/>
+      <path d="M-4 26v14m10-14v14" stroke="#d7c28c" stroke-width="2"/>
+      <path d="M-5-35q6-7 11 0" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+      <path d="m-29 1-8-13m62 13 8-13" stroke="#eee5d7" stroke-width="3" stroke-linecap="round">
+        <animate attributeName="d" values="m-29 1-8-13m62 13 8-13;m-29 1-12-7m66 7 12-7;m-29 1-8-13m62 13 8-13" dur="2.4s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <circle cx="986" cy="358" r="21" fill="url(#orb)" filter="url(#softGlow)">
+      <animate attributeName="r" values="18;23;18" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <ellipse cx="986" cy="358" rx="44" ry="14" fill="none" stroke="#89f0e2" stroke-opacity=".78" stroke-width="1.5" transform="rotate(-24 986 358)">
+      <animateTransform attributeName="transform" type="rotate" values="-24 986 358;336 986 358" dur="8s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle cx="1018" cy="339" r="3.5" fill="#fff2bd">
+      <animateMotion dur="4s" repeatCount="indefinite" path="M0 0c-22-20-45-8-62 18 22 19 45 8 62-18"/>
+    </circle>
+
+    <g transform="translate(1274 313) rotate(-12)">
+      <path d="M-24-30h48v66h-48Z" fill="#554478" stroke="#e4cb91" stroke-width="2"/>
+      <path d="M-17-22h34v48h-34Z" fill="#f0dfb8"/>
+      <path d="M0-22v48m-13-36h10m5 8h10m-25 9h10m5 8h10" stroke="#8a6b9e" stroke-width="2"/>
+      <path d="M-28-31q28-10 56 0" fill="none" stroke="#f0d892" stroke-width="2"/>
+      <animateTransform attributeName="transform" type="rotate" values="-12 0 0;-5 0 0;-12 0 0" dur="4s" repeatCount="indefinite"/>
+    </g>
+    <path d="M949 314q48-55 94-28t93-6" fill="none" stroke="url(#aurora)" stroke-opacity=".42" stroke-width="2" stroke-dasharray="4 8">
+      <animate attributeName="stroke-dashoffset" values="0;24" dur="3s" repeatCount="indefinite"/>
+    </path>
   </g>
 </svg>
