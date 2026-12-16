@@ -106,12 +106,12 @@
       </circle>
       <circle cx="1012" cy="239" r="5" fill="#fff" filter="url(#glow)"/>
 
-      <g>
-        <path d="M1012 239 1088 145" stroke="#8cf0e3" stroke-width="2.5" filter="url(#glow)"/>
-        <circle cx="1088" cy="145" r="7" fill="#bffcf0" stroke="#fff" stroke-width="1.5" filter="url(#glow)"/>
-        <animateTransform attributeName="transform" type="rotate" values="0 1012 239;360 1012 239" dur="9s" repeatCount="indefinite"/>
-      </g>
-      <text x="1096" y="138" fill="#d8fff7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">|ψ⟩</text>
+      <path d="M1012 239 1122 173" stroke="#8cf0e3" stroke-width="2.5" filter="url(#glow)">
+        <animate attributeName="d" values="M1012 239L1122 173;M1012 239L1090 173;M1012 239L1012 173;M1012 239L934 173;M1012 239L902 173;M1012 239L934 173;M1012 239L1012 173;M1012 239L1090 173;M1012 239L1122 173" keyTimes="0;.125;.25;.375;.5;.625;.75;.875;1" dur="9s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="1122" cy="173" r="7" fill="#bffcf0" stroke="#fff" stroke-width="1.5" filter="url(#glow)">
+        <animate attributeName="cx" values="1122;1090;1012;934;902;934;1012;1090;1122" keyTimes="0;.125;.25;.375;.5;.625;.75;.875;1" dur="9s" repeatCount="indefinite"/>
+      </circle>
 
       <circle cx="1012" cy="239" r="147" fill="none" stroke="#94e9e2" stroke-opacity=".3" stroke-dasharray="2 9">
         <animateTransform attributeName="transform" type="rotate" values="0 1012 239;360 1012 239" dur="28s" repeatCount="indefinite"/>
@@ -124,19 +124,50 @@
       </circle>
     </g>
 
-    <g fill="none" stroke="url(#orbit)" stroke-width="1.5" opacity=".65">
-      <path d="M1194 151q44-31 89 0t0 63q-44 31-89 0t0-63Z" stroke-dasharray="5 6">
-        <animate attributeName="stroke-dashoffset" values="0;44" dur="4s" repeatCount="indefinite"/>
+    <g>
+      <rect x="701" y="124" width="154" height="242" rx="13" fill="#0c1026" stroke="#9e9aff" stroke-opacity=".3"/>
+      <text x="715" y="148" fill="#c8c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing=".8">STATE PREPARATION</text>
+      <text x="710" y="205" fill="#d6d2f3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">|0⟩</text>
+      <path d="M727 201h7m40 0h9m40 0h8" stroke="#85dfdb" stroke-width="1.5" marker-end="url(#arrow)"/>
+      <rect x="734" y="180" width="40" height="42" rx="5" fill="#20264a" stroke="#76d9d3" stroke-opacity=".7"/>
+      <text x="754" y="197" text-anchor="middle" fill="#a8eee4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">Ry</text>
+      <text x="754" y="212" text-anchor="middle" fill="#9ea2c8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8">θ</text>
+      <rect x="783" y="180" width="40" height="42" rx="5" fill="#282346" stroke="#b09ce7" stroke-opacity=".75"/>
+      <text x="803" y="197" text-anchor="middle" fill="#e1c3f1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">Rz</text>
+      <text x="803" y="212" text-anchor="middle" fill="#b8a8df" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8">φ</text>
+      <text x="829" y="205" fill="#d6d2f3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">|ψ⟩</text>
+      <circle r="3" fill="#fff2bd" filter="url(#glow)">
+        <animateMotion dur="3.4s" repeatCount="indefinite" path="M727 201H831"/>
+      </circle>
+      <text x="715" y="251" fill="#a8aacb" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="9">Ry tilts the state</text>
+      <text x="715" y="266" fill="#a8aacb" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="9">Rz shifts its phase</text>
+      <path d="M716 302c14-23 23 23 37 0s23 23 37 0 23 23 37 0" fill="none" stroke="url(#orbit)" stroke-width="1.5" stroke-dasharray="4 5">
+        <animate attributeName="stroke-dashoffset" values="0;36" dur="3s" repeatCount="indefinite"/>
       </path>
-      <path d="M1184 333q46-30 92 0t0 62q-46 30-92 0t0-62Z" opacity=".6">
-        <animateTransform attributeName="transform" type="rotate" values="0 1230 364;360 1230 364" dur="22s" repeatCount="indefinite"/>
-      </path>
+      <text x="715" y="337" fill="#8587ab" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8">phase interference</text>
     </g>
-    <circle cx="1238" cy="181" r="3.5" fill="#f3a5dc" filter="url(#glow)">
-      <animateMotion dur="4.5s" repeatCount="indefinite" path="M0 0c28-24 55-4 0 30-28 24-55 4 0-30"/>
-    </circle>
-    <circle cx="1230" cy="364" r="3" fill="#8df0e3" filter="url(#glow)">
-      <animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/>
-    </circle>
+
+    <g>
+      <rect x="1171" y="124" width="157" height="242" rx="13" fill="#0c1026" stroke="#9e9aff" stroke-opacity=".3"/>
+      <text x="1184" y="148" fill="#c8c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing=".8">STATE READOUT</text>
+      <text x="1184" y="168" fill="#d6d2f3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">|ψ⟩ = α|0⟩ + β|1⟩</text>
+      <text x="1184" y="191" fill="#a8aacb" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">θ = 60°</text>
+      <text x="1184" y="210" fill="#a8aacb" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">phase φ</text>
+      <circle cx="1297" cy="203" r="14" fill="none" stroke="#7779b8" stroke-opacity=".7"/>
+      <circle cx="1297" cy="203" r="10" fill="none" stroke="#90e6df" stroke-opacity=".75"/>
+      <circle cx="1307" cy="203" r="3" fill="#f3a5dc" filter="url(#glow)">
+        <animateTransform attributeName="transform" type="rotate" values="0 1297 203;360 1297 203" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="1184" y="235" fill="#92e7dc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">α = 0.866</text>
+      <text x="1184" y="251" fill="#d5b8ef" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">β = 0.500eⁱᶲ</text>
+      <path d="M1184 262h130" stroke="#7779b8" stroke-opacity=".35"/>
+      <text x="1184" y="281" fill="#c8c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">P(0) 75%</text>
+      <rect x="1184" y="287" width="130" height="6" rx="3" fill="#262b4e"/>
+      <rect x="1184" y="287" width="98" height="6" rx="3" fill="#82e6d7"/>
+      <text x="1184" y="315" fill="#c8c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">P(1) 25%</text>
+      <rect x="1184" y="321" width="130" height="6" rx="3" fill="#262b4e"/>
+      <rect x="1184" y="321" width="32.5" height="6" rx="3" fill="#b69ce8"/>
+      <text x="1184" y="349" fill="#8587ab" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8">computational basis</text>
+    </g>
   </g>
 </svg>
