@@ -10,11 +10,6 @@ I’m **Ammar M. Eid**, a software engineering student at AIU and software teste
 `Software Engineering` &nbsp;·&nbsp; `Software Testing` &nbsp;·&nbsp; `Quantum Computing`
 </div>
 
-<div align="center">
-  <img src="assets/anime-orbit-portrait.svg" alt="Original animated anime-inspired inventor portrait" width="48%">
-  <img src="assets/enchanted-archive.svg" alt="Original animated fantasy scholar, owl, and floating books" width="48%">
-</div>
-
 ---
 
 ### 🧪 Build it. Test it. Keep learning.
