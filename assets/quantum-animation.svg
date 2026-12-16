@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="380" viewBox="0 0 1400 380" role="img" aria-labelledby="title desc">
-  <title id="title">Quantum motion</title>
-  <desc id="desc">A calm, animated quantum-inspired particle field with glowing orbital paths and drifting particles.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="460" viewBox="0 0 1400 460" role="img" aria-labelledby="title desc">
+  <title id="title">Quantum state in motion</title>
+  <desc id="desc">A glowing Bloch sphere with an animated qubit state vector precessing in phase, beside a code sketch and illustrative sample checks.</desc>
   <defs>
     <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1430"/>
@@ -8,76 +8,135 @@
       <stop offset="1" stop-color="#21183f"/>
     </linearGradient>
     <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#63d9d4" stop-opacity=".25"/>
+      <stop offset="0" stop-color="#63d9d4" stop-opacity=".2"/>
       <stop offset=".48" stop-color="#a8a2ff"/>
-      <stop offset="1" stop-color="#ef9fd5" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#ef9fd5" stop-opacity=".3"/>
     </linearGradient>
-    <radialGradient id="core">
+    <radialGradient id="sphere">
+      <stop offset="0" stop-color="#32426f" stop-opacity=".7"/>
+      <stop offset=".78" stop-color="#242b52" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#111832" stop-opacity=".98"/>
+    </radialGradient>
+    <radialGradient id="nucleus">
       <stop offset="0" stop-color="#fff"/>
-      <stop offset=".18" stop-color="#c5f8ee"/>
-      <stop offset=".46" stop-color="#83dfdd"/>
-      <stop offset="1" stop-color="#8f80e8" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#bffcf0"/>
+      <stop offset="1" stop-color="#7fe1dc" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="nebula">
-      <stop offset="0" stop-color="#8378da" stop-opacity=".2"/>
-      <stop offset="1" stop-color="#8378da" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0 7 3.5 0 7Z" fill="#87e8df"/>
+    </marker>
   </defs>
 
-  <rect width="1400" height="380" rx="26" fill="url(#space)"/>
-  <ellipse cx="900" cy="190" rx="455" ry="245" fill="url(#nebula)"/>
-  <path d="M0 315c235-68 366 32 605-26s378-68 544-27 192 16 251-7" fill="none" stroke="url(#orbit)" stroke-opacity=".16" stroke-width="2"/>
-
+  <rect width="1400" height="460" rx="28" fill="url(#space)"/>
+  <ellipse cx="1040" cy="210" rx="370" ry="260" fill="#8278db" opacity=".06"/>
   <g fill="#e9eaff">
-    <circle cx="87" cy="73" r="1.5"><animate attributeName="opacity" values=".25;1;.25" dur="3.8s" repeatCount="indefinite"/></circle>
-    <circle cx="226" cy="284" r="1.2"><animate attributeName="opacity" values="1;.3;1" dur="4.6s" repeatCount="indefinite"/></circle>
-    <circle cx="413" cy="91" r="1.7"><animate attributeName="opacity" values=".3;.95;.3" dur="5.1s" repeatCount="indefinite"/></circle>
-    <circle cx="588" cy="320" r="1.3"><animate attributeName="opacity" values=".25;1;.25" dur="3.3s" repeatCount="indefinite"/></circle>
-    <circle cx="1252" cy="83" r="1.5"><animate attributeName="opacity" values="1;.35;1" dur="4.2s" repeatCount="indefinite"/></circle>
-    <circle cx="1321" cy="271" r="1.3"><animate attributeName="opacity" values=".3;1;.3" dur="5.4s" repeatCount="indefinite"/></circle>
+    <circle cx="87" cy="55" r="1.7"><animate attributeName="opacity" values=".25;1;.25" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="490" cy="73" r="1.4"><animate attributeName="opacity" values="1;.25;1" dur="4.6s" repeatCount="indefinite"/></circle>
+    <circle cx="638" cy="410" r="1.3"><animate attributeName="opacity" values=".3;.95;.3" dur="5.1s" repeatCount="indefinite"/></circle>
+    <circle cx="1326" cy="62" r="1.5"><animate attributeName="opacity" values=".25;1;.25" dur="3.3s" repeatCount="indefinite"/></circle>
+    <circle cx="1361" cy="400" r="1.3"><animate attributeName="opacity" values="1;.35;1" dur="4.2s" repeatCount="indefinite"/></circle>
   </g>
 
-  <g transform="translate(900 190)" fill="none">
-    <ellipse rx="330" ry="94" stroke="url(#orbit)" stroke-width="1.6" opacity=".78">
-      <animateTransform attributeName="transform" type="rotate" values="0;360" dur="42s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse rx="278" ry="79" transform="rotate(58)" stroke="url(#orbit)" stroke-width="1.4" opacity=".62">
-      <animateTransform attributeName="transform" type="rotate" values="58 0 0;418 0 0" dur="34s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse rx="224" ry="64" transform="rotate(118)" stroke="url(#orbit)" stroke-width="1.2" stroke-dasharray="3 8" opacity=".5">
-      <animate attributeName="stroke-dashoffset" values="0;44" dur="8s" repeatCount="indefinite"/>
-    </ellipse>
+  <g transform="translate(66 76)">
+    <rect width="167" height="27" rx="13.5" fill="#ffffff" fill-opacity=".08" stroke="#c1b6ff" stroke-opacity=".34"/>
+    <circle cx="15" cy="13.5" r="4" fill="#72e1d1"/>
+    <text x="29" y="18" fill="#d2ccff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">QUANTUM / TEST LAB</text>
+  </g>
+  <text x="62" y="165" fill="#fff" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="57" font-weight="750" letter-spacing="-2">Ammar M. Eid</text>
+  <text x="67" y="201" fill="#c8c7e8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18">Software engineering student · Software tester</text>
 
-    <circle r="71" fill="url(#core)" opacity=".42">
-      <animate attributeName="r" values="58;78;58" dur="4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values=".24;.52;.24" dur="4s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="15" fill="#b9fff2" filter="url(#softGlow)">
-      <animate attributeName="r" values="12;16;12" dur="3.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="5" fill="#fff"/>
-
-    <circle r="5" fill="#71e4dc" filter="url(#softGlow)">
-      <animateMotion dur="11s" repeatCount="indefinite" path="M330 0 A330 94 0 1 1 -330 0 A330 94 0 1 1 330 0"/>
-    </circle>
-    <circle r="4" fill="#f3a5dc" filter="url(#softGlow)">
-      <animateMotion dur="14s" repeatCount="indefinite" path="M278 0 A278 79 0 1 0 -278 0 A278 79 0 1 0 278 0"/>
-    </circle>
-    <circle r="3.5" fill="#c7b9ff" filter="url(#softGlow)">
-      <animateMotion dur="9s" repeatCount="indefinite" path="M224 0 A224 64 0 1 1 -224 0 A224 64 0 1 1 224 0"/>
-    </circle>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
+    <rect x="66" y="220" width="164" height="25" rx="12.5" fill="#70e1d1" fill-opacity=".1" stroke="#70e1d1" stroke-opacity=".36"/>
+    <text x="148" y="236" text-anchor="middle" fill="#9cebdd">ENGINEERING</text>
+    <rect x="240" y="220" width="111" height="25" rx="12.5" fill="#a8a2ff" fill-opacity=".1" stroke="#a8a2ff" stroke-opacity=".4"/>
+    <text x="295.5" y="236" text-anchor="middle" fill="#c8c0ff">TESTING</text>
+    <rect x="361" y="220" width="177" height="25" rx="12.5" fill="#f0a6d9" fill-opacity=".1" stroke="#f0a6d9" stroke-opacity=".38"/>
+    <text x="449.5" y="236" text-anchor="middle" fill="#f4bde0">QUANTUM CURIOSITY</text>
   </g>
 
-  <g fill="#aaf3e9" filter="url(#softGlow)">
-    <circle cx="508" cy="164" r="2.5"><animate attributeName="opacity" values=".1;.9;.1" dur="3.5s" repeatCount="indefinite"/></circle>
-    <circle cx="1195" cy="230" r="2"><animate attributeName="opacity" values=".9;.15;.9" dur="4.1s" repeatCount="indefinite"/></circle>
-    <circle cx="1067" cy="62" r="2.2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+  <g>
+    <rect x="65" y="270" width="575" height="153" rx="15" fill="#0c1026" fill-opacity=".9" stroke="#9e9aff" stroke-opacity=".32"/>
+    <path d="M65 308h575" stroke="#9e9aff" stroke-opacity=".2"/>
+    <circle cx="86" cy="289" r="4" fill="#ff7a91"/>
+    <circle cx="101" cy="289" r="4" fill="#f6c96a"/>
+    <circle cx="116" cy="289" r="4" fill="#72e1d1"/>
+    <text x="138" y="293" fill="#a8a9c8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">sample.ts · workflow sketch</text>
+    <text x="87" y="335" fill="#bdadff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">const flow = [<tspan fill="#9cebdd">"validate"</tspan>, <tspan fill="#9cebdd">"model"</tspan>, <tspan fill="#9cebdd">"price"</tspan>];</text>
+    <text x="87" y="361" fill="#e2e3f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13"><tspan fill="#f0a6d9">await</tspan> runChecks(flow);</text>
+    <rect x="270" y="349" width="7" height="16" rx="1" fill="#82e6d7">
+      <animate attributeName="opacity" values="1;.12;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+    <text x="87" y="394" fill="#82e6d7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">// sample run: 3 / 3 checks passed</text>
+    <text x="87" y="411" fill="#8688ad" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing=".8">ILLUSTRATIVE CODE · NOT A LIVE TEST REPORT</text>
+  </g>
+
+  <g>
+    <rect x="686" y="49" width="661" height="374" rx="19" fill="#10152e" fill-opacity=".82" stroke="#b3aaff" stroke-opacity=".33"/>
+    <circle cx="714" cy="78" r="4" fill="#72e1d1"/>
+    <text x="728" y="82" fill="#d6d2f3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.4">QUBIT STATE / BLOCH SPHERE</text>
+
+    <g>
+      <circle cx="1012" cy="239" r="132" fill="url(#sphere)" stroke="#8f91e7" stroke-opacity=".72" stroke-width="1.5"/>
+      <ellipse cx="1012" cy="239" rx="132" ry="43" fill="none" stroke="#87dfdd" stroke-opacity=".62"/>
+      <ellipse cx="1012" cy="239" rx="54" ry="132" fill="none" stroke="#b5a5f1" stroke-opacity=".6"/>
+      <ellipse cx="1012" cy="239" rx="54" ry="132" transform="rotate(58 1012 239)" fill="none" stroke="#918cdb" stroke-opacity=".45"/>
+      <path d="M880 239a132 43 0 0 0 264 0" fill="none" stroke="#b6a8f4" stroke-opacity=".42" stroke-dasharray="4 6"/>
+      <path d="M1012 239V98" stroke="#8b94bc" stroke-opacity=".5" stroke-dasharray="3 5"/>
+      <path d="M1012 239V99" stroke="#87e8df" stroke-opacity=".65" marker-end="url(#arrow)"/>
+      <path d="M1012 239h133" stroke="#9e9aba" stroke-opacity=".34" stroke-dasharray="3 5"/>
+      <path d="M1012 239h133" stroke="#87e8df" stroke-opacity=".35" marker-end="url(#arrow)"/>
+      <text x="1001" y="96" fill="#d6d2f3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">|0⟩</text>
+      <text x="1001" y="390" fill="#a8a9c8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">|1⟩</text>
+      <text x="1149" y="245" fill="#a8a9c8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">φ</text>
+      <text x="1031" y="173" fill="#bcb7ef" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">θ</text>
+
+      <path d="M1012 119a120 120 0 0 1 101 55" fill="none" stroke="#d4c3ff" stroke-opacity=".24" stroke-width="5">
+        <animate attributeName="stroke-dasharray" values="1 380;70 310;1 380" dur="5s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="1012" cy="239" r="43" fill="url(#nucleus)" opacity=".36">
+        <animate attributeName="r" values="34;49;34" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".2;.5;.2" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1012" cy="239" r="5" fill="#fff" filter="url(#glow)"/>
+
+      <g>
+        <path d="M1012 239 1088 145" stroke="#8cf0e3" stroke-width="2.5" filter="url(#glow)"/>
+        <circle cx="1088" cy="145" r="7" fill="#bffcf0" stroke="#fff" stroke-width="1.5" filter="url(#glow)"/>
+        <animateTransform attributeName="transform" type="rotate" values="0 1012 239;360 1012 239" dur="9s" repeatCount="indefinite"/>
+      </g>
+      <text x="1096" y="138" fill="#d8fff7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">|ψ⟩</text>
+
+      <circle cx="1012" cy="239" r="147" fill="none" stroke="#94e9e2" stroke-opacity=".3" stroke-dasharray="2 9">
+        <animateTransform attributeName="transform" type="rotate" values="0 1012 239;360 1012 239" dur="28s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="4" fill="#f3a5dc" filter="url(#glow)">
+        <animateMotion dur="7s" repeatCount="indefinite" path="M1012 92a147 147 0 1 1-.1 0"/>
+      </circle>
+      <circle r="3" fill="#90f1e4" filter="url(#glow)">
+        <animateMotion dur="10s" repeatCount="indefinite" path="M1012 92a147 147 0 1 0-.1 0"/>
+      </circle>
+    </g>
+
+    <g fill="none" stroke="url(#orbit)" stroke-width="1.5" opacity=".65">
+      <path d="M1194 151q44-31 89 0t0 63q-44 31-89 0t0-63Z" stroke-dasharray="5 6">
+        <animate attributeName="stroke-dashoffset" values="0;44" dur="4s" repeatCount="indefinite"/>
+      </path>
+      <path d="M1184 333q46-30 92 0t0 62q-46 30-92 0t0-62Z" opacity=".6">
+        <animateTransform attributeName="transform" type="rotate" values="0 1230 364;360 1230 364" dur="22s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <circle cx="1238" cy="181" r="3.5" fill="#f3a5dc" filter="url(#glow)">
+      <animateMotion dur="4.5s" repeatCount="indefinite" path="M0 0c28-24 55-4 0 30-28 24-55 4 0-30"/>
+    </circle>
+    <circle cx="1230" cy="364" r="3" fill="#8df0e3" filter="url(#glow)">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/>
+    </circle>
   </g>
 </svg>
